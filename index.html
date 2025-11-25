@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workout Flip Card Widget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="card-shell">
+      <header class="card-header">
+        <div class="title-block">
+          <p class="eyebrow">Weekly Training</p>
+          <h1>Workout Overview</h1>
+          <p class="subtitle">Track your progress and drill into individual sessions.</p>
+        </div>
+        <button id="flipButton" class="flip-btn" aria-label="Flip card to view workouts" type="button">Flip</button>
+      </header>
+
+      <div class="flip-card" aria-live="polite">
+        <div class="flip-card-inner" id="flipCard">
+          <div class="flip-card-face flip-card-front" aria-label="Workout overview">
+            <div class="overview-grid">
+              <div class="overview-tile">
+                <p class="tile-label">Workouts</p>
+                <p class="tile-value" id="overviewWorkouts">0</p>
+                <p class="tile-subtext">completed this week</p>
+              </div>
+              <div class="overview-tile">
+                <p class="tile-label">Minutes</p>
+                <p class="tile-value" id="overviewMinutes">0</p>
+                <p class="tile-subtext">time invested</p>
+              </div>
+              <div class="overview-tile">
+                <p class="tile-label">Calories</p>
+                <p class="tile-value" id="overviewCalories">0</p>
+                <p class="tile-subtext">burned</p>
+              </div>
+              <div class="overview-tile">
+                <p class="tile-label">Focus</p>
+                <p class="tile-value" id="overviewFocus">—</p>
+                <p class="tile-subtext">primary goal</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card-face flip-card-back" aria-label="Workout list">
+            <div class="list-header">
+              <div>
+                <p class="eyebrow">This week</p>
+                <h2>Workouts</h2>
+              </div>
+              <p class="subtitle">Tap a workout in your chat kit to see the full plan.</p>
+            </div>
+            <ul id="workoutList" class="workout-list" aria-label="Workouts"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
